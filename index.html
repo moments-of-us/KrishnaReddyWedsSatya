@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Padala's Wedding Invitation — Krishna Reddy & Satya</title>
+  <meta name="description" content="You are cordially invited to the wedding of Krishna Reddy & Satya — Wednesday, 30th December 2026, Sri Sai Baba Kalyana Mandapamu, Balabhadrapuram.">
+  <meta property="og:title" content="Padala's Wedding Invitation — Krishna Reddy & Satya">
+  <meta property="og:description" content="Reception: 30th December 2026, 7 PM · Muhurtham: early hours of Thursday, 31st December 2026 at 3:52 AM">
+  <meta property="og:image" content="images/couple.jpg">
+  <meta name="theme-color" content="#6d1023">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Jost:wght@300;400;500&family=Noto+Serif+Telugu:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+  <!-- ===== Opening doors ===== -->
+  <div id="intro">
+    <div class="door l" data-corners></div>
+    <div class="door r" data-corners></div>
+    <div class="seal">
+      <div class="seal-ring">
+        <svg viewBox="-100 -100 200 200" data-mandala></svg>
+        <div class="mono foil" id="mono"></div>
+      </div>
+      <div class="te">శుభ వివాహం</div>
+      <div class="fam foil" id="famLine"></div>
+      <p>You are cordially invited</p>
+      <button class="btn" id="openBtn">Open Invitation</button>
+    </div>
+  </div>
+
+  <!-- ===== Navigation ===== -->
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#couple">Couple</a>
+    <a href="#events">Events</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#venue">Venue</a>
+    <a href="#rsvp" id="rsvpNav">RSVP</a>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <section id="home">
+    <div class="hero-mandala"><svg viewBox="-100 -100 200 200" data-mandala></svg></div>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <div class="te reveal"><span class="nw">శ్రీరస్తు · శుభమస్తు</span> · <span class="nw">శుభ వివాహం</span></div>
+        <p class="pre reveal" id="invLine"></p>
+        <h1 class="names reveal" id="heroNames"></h1>
+        <p class="req reveal">request the honour of your presence with family and friends to bless the couple as they begin their new life together.</p>
+        <div class="date-band reveal" id="dateBand"></div>
+        <p class="muhurtham-note reveal" id="muhNote"></p>
+        <div class="reveal">
+          <div class="cd-label">Counting down to the Muhurtham</div>
+          <div class="countdown" id="countdown"></div>
+        </div>
+      </div>
+      <div class="hero-photo reveal" id="heroPhoto"></div>
+    </div>
+    <a href="#couple" class="scroll-cue">SCROLL<i></i></a>
+  </section>
+
+  <div class="strip"></div>
+
+  <!-- ===== Couple ===== -->
+  <section id="couple">
+    <div class="wrap">
+      <div class="head reveal">
+        <div class="eyebrow">The Happy Couple</div>
+        <h2 class="title">Groom &amp; Bride</h2>
+        <svg data-orn></svg>
+      </div>
+      <div class="couple">
+        <div class="person reveal" id="groom"></div>
+        <div class="big-amp foil reveal">&amp;</div>
+        <div class="person reveal" id="bride"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Photo band ===== -->
+  <div class="band zoomable" id="band">
+    <div class="bg" id="bandBg"></div>
+    <div class="inner reveal">
+      <div class="eyebrow">Save the Date</div>
+      <h2 class="foil">Two Hearts, One Journey</h2>
+      <p id="bandDate"></p>
+    </div>
+  </div>
+
+  <div class="strip"></div>
+
+  <!-- ===== Events ===== -->
+  <section id="events">
+    <div class="wrap">
+      <div class="head reveal">
+        <div class="eyebrow" style="color:var(--gold-l)">Join Us For</div>
+        <h2 class="title foil">The Celebrations</h2>
+        <svg data-orn></svg>
+      </div>
+      <div class="events" id="eventList"></div>
+    </div>
+  </section>
+
+  <div class="strip"></div>
+
+  <!-- ===== Gallery (built from WEDDING.gallery) ===== -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="head reveal">
+        <div class="eyebrow">Captured Moments</div>
+        <h2 class="title">Our Moments</h2>
+        <svg data-orn></svg>
+      </div>
+      <div class="gallery" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== Venue ===== -->
+  <section id="venue">
+    <div class="wrap">
+      <div class="head reveal">
+        <div class="eyebrow">Where To Find Us</div>
+        <h2 class="title">The Venue</h2>
+        <svg data-orn></svg>
+      </div>
+      <div class="venue reveal">
+        <div class="info" data-corners>
+          <div class="eyebrow">Wedding Venue</div>
+          <h3 id="venueName"></h3>
+          <p class="addr" id="venueAddr"></p>
+          <div class="btns"><a class="btn solid" id="dirBtn" target="_blank" rel="noopener">Get Directions</a></div>
+        </div>
+        <iframe id="map" loading="lazy" title="Venue map" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RSVP (shown only when WEDDING.rsvp.whatsapp is set) ===== -->
+  <section id="rsvp">
+    <div class="wrap">
+      <div class="head reveal">
+        <div class="eyebrow">Kindly Respond</div>
+        <h2 class="title">Will You Join Us?</h2>
+        <svg data-orn></svg>
+      </div>
+      <div class="rsvp-card reveal" data-corners>
+        <form id="rsvpForm">
+          <div class="row">
+            <div class="field"><label for="rName">Your Name</label><input id="rName" required placeholder="Full name"></div>
+            <div class="field"><label for="rPhone">Phone</label><input id="rPhone" type="tel" placeholder="Mobile number"></div>
+          </div>
+          <div class="field">
+            <label>Attending?</label>
+            <div class="choice">
+              <label><input type="radio" name="att" value="Joyfully accepts" checked><span>Joyfully Accept</span></label>
+              <label><input type="radio" name="att" value="Regretfully declines"><span>Regretfully Decline</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="rGuests">Number of Guests</label>
+            <select id="rGuests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select>
+          </div>
+          <div class="field"><label for="rMsg">Wishes for the Couple</label><textarea id="rMsg" rows="3" placeholder="Leave a blessing"></textarea></div>
+          <button class="btn solid" type="submit">Send RSVP on WhatsApp</button>
+        </form>
+        <div class="thanks" id="thanks"><h3>Thank You!</h3><p>Your blessings mean the world to us.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"></div>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="te">శుభ వివాహం</div>
+    <div class="eyebrow">With love &amp; blessings</div>
+    <h2 class="names foil" id="footNames"></h2>
+    <div class="tag" id="tagline"></div>
+    <p>Your presence and blessings are the greatest gift to us.</p>
+    <button class="btn" id="shareBtn">Share Invitation</button>
+    <small id="footFam"></small>
+  </footer>
+
+  <!-- ===== Overlays ===== -->
+  <div id="petals"></div>
+  <div id="lightbox">
+    <button class="lb-btn lb-prev" aria-label="Previous photo">&#8249;</button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <button class="lb-btn lb-next" aria-label="Next photo">&#8250;</button>
+    <button class="lb-btn lb-close" aria-label="Close">&times;</button>
+  </div>
+  <button id="music" aria-label="Play or pause music">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M9 18V5l12-2v13" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+  </button>
+  <audio id="audio" loop></audio>
+  <div id="toast"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
